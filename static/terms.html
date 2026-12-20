@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Use | AgentOS Console</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="aws-topbar">
+    <div class="aws-topbar-left">
+      <div class="aws-logo">
+        <span class="aws-logo-box" aria-hidden="true">AO</span>
+        <span>AgentOS</span>
+      </div>
+      <span class="aws-divider" aria-hidden="true"></span>
+      <span class="aws-service-name">Terms of Use</span>
+    </div>
+  </header>
+  <div class="legal-shell">
+    <div class="auth-center">
+      <div class="legal-card">
+      <div class="legal-top">
+        <strong>AgentOS Terms of Use</strong>
+        <a class="btn btn-sm" href="/">Back to console</a>
+      </div>
+      <div class="legal-body">
+        <p class="legal-meta">Effective: December 20, 2026 | Version 2.0</p>
+
+        <h2>1. Scope of Software</h2>
+        <p>AgentOS is a local, operator-controlled runtime for scheduling, monitoring, checkpointing, and auditing autonomous agent workflows. By running this instance, you accept responsibility for the workloads and configuration supplied to it.</p>
+
+        <h2>2. Authorized Use</h2>
+        <p>Operate this console only on systems and datasets you are authorized to access. Use synthetic data during evaluation, demonstrations, and fault-injection exercises. Do not expose the loopback HTTP service directly to the public internet without a TLS-terminating reverse proxy and proper network controls.</p>
+
+        <h2>3. Security Boundaries</h2>
+        <p>Access is gated by an operator token, expiring HttpOnly session cookies, and CSRF verification. Built-in worker processes run with minimal environment variables and isolated Python flags; however, untrusted arbitrary code requires OS-level container or VM sandboxing beyond this runtime.</p>
+
+        <h2>4. Optional Model Integration</h2>
+        <p>The default workflow runs offline using deterministic Python rules. Enabling <code>AGENTOS_MODEL</code> routes synthetic step inputs to your configured local Ollama service on <code>127.0.0.1:11434</code>. You remain responsible for reviewing model output before relying on it.</p>
+
+        <h2>5. Warranty &amp; Liability</h2>
+        <p>This software is provided on an "as is" basis without warranties of fitness for a particular purpose or uninterrupted availability. Always maintain independent backups of critical records.</p>
+      </div>
+      <div class="legal-foot">
+        <a href="/privacy">Privacy Policy</a>
+        <span class="sep">|</span>
+        <a href="/">Console</a>
+      </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+

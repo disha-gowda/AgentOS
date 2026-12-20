@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+agentos.db
+agentos.db-shm
+agentos.db-wal
+backups/
+*.log
+.venv/
+venv/
+

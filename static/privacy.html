@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | AgentOS Console</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="aws-topbar">
+    <div class="aws-topbar-left">
+      <div class="aws-logo">
+        <span class="aws-logo-box" aria-hidden="true">AO</span>
+        <span>AgentOS</span>
+      </div>
+      <span class="aws-divider" aria-hidden="true"></span>
+      <span class="aws-service-name">Privacy Policy</span>
+    </div>
+  </header>
+  <div class="legal-shell">
+    <div class="auth-center">
+      <div class="legal-card">
+      <div class="legal-top">
+        <strong>AgentOS Privacy Policy</strong>
+        <a class="btn btn-sm" href="/">Back to console</a>
+      </div>
+      <div class="legal-body">
+        <p class="legal-meta">Effective: December 20, 2026 | Version 2.0</p>
+
+        <h2>1. Local-Only Storage</h2>
+        <p>All runtime state, checkpoints, memories, idempotency records, approval decisions, and hash-chained audit events are stored locally inside your configured SQLite database (<code>AGENTOS_DB_PATH</code>). AgentOS sends no telemetry, analytics, or crash reports to external servers.</p>
+
+        <h2>2. Data Masking &amp; Minimization</h2>
+        <p>Before persisting memories, logs, or approval requests, DataShield applies deterministic masking to common sensitive patterns including email addresses, phone numbers, SSNs, card-like numbers, API keys, and bearer tokens.</p>
+
+        <h2>3. Cookies &amp; Browser Storage</h2>
+        <p>The console sets one functional <code>HttpOnly; SameSite=Strict</code> session cookie (<code>agentos_session</code>) strictly for operator authentication. No advertising, tracking, or third-party cookies are used. Optional display theme preference is stored locally in <code>localStorage</code> under <code>agentos_theme</code>.</p>
+
+        <h2>4. Logs &amp; Retention</h2>
+        <p>Structured HTTP access logs record timestamp, request ID, method, route path, status code, and latency only. Tokens, cookies, and query strings are never logged. You control retention by exporting logs, backing up, or deleting your local SQLite file and <code>backups/</code> directory.</p>
+
+        <h2>5. Optional Local Model Calls</h2>
+        <p>When <code>AGENTOS_MODEL</code> is unset, no outbound HTTP requests are made. When set, step inputs and up to three masked context entries are sent solely to <code>127.0.0.1:11434</code> with HTTP redirects disabled.</p>
+      </div>
+      <div class="legal-foot">
+        <a href="/terms">Terms of Use</a>
+        <span class="sep">|</span>
+        <a href="/">Console</a>
+      </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+

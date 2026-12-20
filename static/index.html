@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgentOS | Management Console</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="aws-topbar">
+    <div class="aws-topbar-left">
+      <div class="aws-logo">
+        <span class="aws-logo-box" aria-hidden="true">AO</span>
+        <span>AgentOS</span>
+      </div>
+      <span class="aws-divider" aria-hidden="true"></span>
+      <span class="aws-service-name">Fault-Tolerant Agent Runtime</span>
+      <span class="aws-region">local-1</span>
+    </div>
+    <div class="aws-topbar-right">
+      <span id="conn-badge" class="aws-conn"><span class="sq"></span>Connecting</span>
+      <button id="theme-btn" class="aws-top-btn" type="button">Dark</button>
+      <button id="backup-btn" class="aws-top-btn" type="button">Backup DB</button>
+      <button id="emergency-btn" class="aws-top-btn aws-top-btn-danger" type="button">Emergency stop</button>
+      <button id="logout-btn" class="aws-top-btn" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <aside id="sidebar">
+    <div class="sidebar-title">AgentOS Console</div>
+    <nav id="nav"></nav>
+    <div class="sidebar-foot">
+      <div id="sidebar-meta">Connecting...</div>
+      <div class="legal-links">
+        <a href="/terms">Terms</a>
+        <span class="sep">|</span>
+        <a href="/privacy">Privacy</a>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <div class="breadcrumb-bar">
+      <span>AgentOS</span>
+      <span>&gt;</span>
+      <strong id="crumb">Overview</strong>
+    </div>
+
+    <div class="content">
+      <section class="page-head">
+        <div>
+          <h1 id="page-title">System Overview</h1>
+          <p id="page-sub" class="muted"></p>
+        </div>
+        <div id="page-actions" class="actions"></div>
+      </section>
+
+      <div id="view">
+        <div class="skeleton-wrap" aria-busy="true" aria-label="Loading console data">
+          <div class="skeleton-strip">
+            <div class="skeleton-cell"><div class="skeleton-block skeleton-short"></div><div class="skeleton-block skeleton-tall"></div><div class="skeleton-block skeleton-mid"></div></div>
+            <div class="skeleton-cell"><div class="skeleton-block skeleton-short"></div><div class="skeleton-block skeleton-tall"></div><div class="skeleton-block skeleton-mid"></div></div>
+            <div class="skeleton-cell"><div class="skeleton-block skeleton-short"></div><div class="skeleton-block skeleton-tall"></div><div class="skeleton-block skeleton-mid"></div></div>
+            <div class="skeleton-cell"><div class="skeleton-block skeleton-short"></div><div class="skeleton-block skeleton-tall"></div><div class="skeleton-block skeleton-mid"></div></div>
+          </div>
+          <div class="skeleton-row"><div class="skeleton-block skeleton-wide"></div><div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block skeleton-mid"></div></div>
+          <div class="skeleton-row"><div class="skeleton-block skeleton-mid"></div><div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block skeleton-wide"></div></div>
+          <div class="skeleton-row"><div class="skeleton-block skeleton-wide"></div><div class="skeleton-block"></div><div class="skeleton-block"></div><div class="skeleton-block skeleton-short"></div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="modal">
+    <div class="modal-head">
+      <h2 id="modal-title">Details</h2>
+      <button id="modal-close" class="btn-ghost" type="button" aria-label="Close">X</button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+  </dialog>
+
+  <div id="toast" class="toast" hidden></div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

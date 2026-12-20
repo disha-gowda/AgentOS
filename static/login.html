@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | AgentOS Console</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="aws-topbar">
+    <div class="aws-topbar-left">
+      <div class="aws-logo">
+        <span class="aws-logo-box" aria-hidden="true">AO</span>
+        <span>AgentOS</span>
+      </div>
+      <span class="aws-divider" aria-hidden="true"></span>
+      <span class="aws-service-name">Management Console Sign In</span>
+    </div>
+  </header>
+
+  <div class="login-shell">
+    <div class="auth-center">
+      <div class="login-card">
+        <div class="login-head">
+          <span class="aws-logo-box" aria-hidden="true">AO</span>
+          <span>Sign in to AgentOS</span>
+        </div>
+        <p class="muted">Enter the access token printed by the supervisor or configured in <code>AGENTOS_ACCESS_TOKEN</code>.</p>
+        <form id="login-form" class="form-grid mt-12">
+          <label>
+            Access token
+            <input id="token-input" type="password" autocomplete="current-password" required minlength="8" placeholder="Paste access token">
+          </label>
+          <button class="btn btn-primary login-btn" type="submit">Sign in</button>
+        </form>
+        <div id="login-error" class="login-error" hidden></div>
+        <div class="login-foot">
+          <a href="/terms">Terms of Use</a>
+          <span class="sep">|</span>
+          <a href="/privacy">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/static/login.js"></script>
+</body>
+</html>
